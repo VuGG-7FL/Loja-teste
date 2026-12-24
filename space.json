@@ -1,0 +1,8 @@
+{
+  "description": "Sistema de vendas para a assistência técnica de celulares Lokness Informática, para registrar produtos, vendas e serviços.",
+  "entry": "client/dist/index.html",
+  "name": "Sistema de Vendas",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "sistema-de-vendas"
+}
